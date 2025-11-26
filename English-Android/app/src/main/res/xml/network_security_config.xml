@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- Cấu hình cho phép kết nối HTTP đến server API local trên máy tính -->
+    <domain-config cleartextTrafficPermitted="true">
+        <!-- 10.0.2.2 là địa chỉ IP đặc biệt để máy ảo Android kết nối tới localhost của máy tính host -->
+        <domain includeSubdomains="false">10.0.2.2</domain>
+    </domain-config>
+</network-security-config>
